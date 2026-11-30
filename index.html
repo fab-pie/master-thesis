@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From the Wrist to the Room</title>
+  <meta name="description" content="Master's thesis by Fabien Pieretti (Institute for Future Technologies, 2026): sensing people with wearables and radio signals.">
+  <style>
+    :root {
+      --bg: #fbfaf8; --fg: #1d1d1f; --muted: #5f6368; --accent: #1f5fa8; --line: #e3e1dc; --card: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #151618; --fg: #ececec; --muted: #a0a4a8; --accent: #7fb0ea; --line: #2c2e31; --card: #1c1d20; }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: var(--bg); color: var(--fg);
+      font: 17px/1.65 Georgia, "Times New Roman", serif;
+    }
+    main { max-width: 760px; margin: 0 auto; padding: 56px 16px 40px; }
+    .kicker { font: 600 13px/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+    h1 { font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; margin: 12px 0 8px; }
+    .subtitle { font-size: 1.25rem; color: var(--muted); margin: 0 0 24px; font-style: italic; }
+    .meta { font: 15px/1.6 system-ui, sans-serif; color: var(--muted); margin-bottom: 28px; }
+    .meta strong { color: var(--fg); font-weight: 600; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 40px; }
+    .btn {
+      font: 600 15px/1 system-ui, sans-serif; text-decoration: none; padding: 12px 18px; border-radius: 8px;
+      border: 1px solid var(--accent); color: var(--accent);
+    }
+    .btn.primary { background: var(--accent); color: var(--bg); }
+    h2 { font: 600 14px/1.4 system-ui, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); border-top: 1px solid var(--line); padding-top: 24px; margin-top: 40px; }
+    .keywords { font: 14px/1.6 system-ui, sans-serif; color: var(--muted); }
+    .viewer { margin-top: 40px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--card); }
+    .viewer object { display: block; width: 100%; height: 85vh; }
+    .viewer p { padding: 16px; font-family: system-ui, sans-serif; }
+    footer { font: 13px/1.6 system-ui, sans-serif; color: var(--muted); text-align: center; padding: 32px 16px; }
+  </style>
+</head>
+<body>
+<main>
+  <div class="kicker">Master's thesis · 2026</div>
+  <h1>From the Wrist to the Room</h1>
+  <p class="subtitle">Sensing People with Wearables and Radio Signals</p>
+  <div class="meta">
+    <strong>Fabien Pieretti</strong><br>
+    Institute for Future Technologies (IFT) · ESILV<br>
+    M.Eng. in Creative Technology &amp; MSc in Human-Computer Interaction<br>
+    Supervisor: Xiao Xiao
+  </div>
+
+  <div class="actions">
+    <a class="btn primary" href="Fabien_Pieretti_Master_Thesis_2026.pdf" download>Download PDF</a>
+    <a class="btn" href="Fabien_Pieretti_Master_Thesis_2026.pdf" target="_blank" rel="noopener">Open in a new tab</a>
+  </div>
+
+  <h2>Abstract</h2>
+  <p>Monitoring the human body has moved from dedicated medical equipment to everyday devices worn on the wrist, and is now moving towards sensing that requires no device on the body at all. This thesis follows that progression through the four main projects of my master's programme in Creative Technology at the Institute for Future Technologies (IFT), two school projects and two internships, ordered from on-body to off-body sensing.</p>
+  <p>The first year focuses on sensing the body directly. OKSI is a screenless running watch that communicates heart rate and step cadence to the runner through light and vibration, for which I designed the straps and the housing, then worked on the electronics of its second PCB with a teammate. At the Bioelectronics department of Mines Saint-Étienne, I designed a flexible PCB for a smart T-shirt monitoring stress in autistic children, and a high-density EMG electrode matrix fabricated in a cleanroom.</p>
+  <p>The second year moves the sensors into the environment. Starting from a 2D prototype, I built ModalPlayground+, which was submitted to CHI Interactivity: it localises a person wearing only a UWB tag in 3D and triggers haptic feedback in spatial zones authored by designers. Finally, at the start-up ZoeCare, I worked on device-free fall detection in care homes from Wi-Fi Channel State Information (CSI). Rather than focusing only on the detection models, I worked on the quality of the radio signal itself, from the acquisition experiments to the sensors deployed in the field.</p>
+  <p>Across these projects, the thesis discusses the trade-offs between intrusiveness, accuracy and robustness that arise when moving from wearables to radio signals.</p>
+  <p class="keywords"><strong>Keywords:</strong> wearables, biosignals, Human Activity Recognition (HAR), radio sensing, embedded systems, Human-Computer Interaction (HCI)</p>
+
+  <div class="viewer">
+    <object data="Fabien_Pieretti_Master_Thesis_2026.pdf" type="application/pdf">
+      <p>Your browser cannot display the PDF here. <a href="Fabien_Pieretti_Master_Thesis_2026.pdf">Download it instead.</a></p>
+    </object>
+  </div>
+</main>
+<footer>© 2026 Fabien Pieretti</footer>
+</body>
+</html>
